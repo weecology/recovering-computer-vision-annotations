@@ -36,7 +36,7 @@ jobs:
 
     - name: Run tests
       run: |
-        pytest tests/test_decompose.py tests/test_detect.py tests/test_legend.py tests/test_classify.py -v --tb=short
+        pytest tests/ -v --tb=short
 
     - name: Upload test results
       if: always()

@@ -227,3 +227,6 @@ results/labelling/
 # model checkpoints
 *.ckpt
 *.pt
+
+# Kaggle run outputs (scripts/kaggle_batch.py pull)
+results/kaggle/
